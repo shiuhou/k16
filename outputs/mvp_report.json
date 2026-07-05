@@ -1,0 +1,329 @@
+{
+  "route_count": 11,
+  "has_conflicts": true,
+  "has_illegal_routes": true,
+  "is_legal": false,
+  "invalid_route_count": 3,
+  "atomic_grid_edge_overlap_count": 3,
+  "illegal_terminal_pass_through_count": 3,
+  "illegal_terminal_pass_through_routes": [
+    {
+      "type": "illegal_terminal_pass_through",
+      "route_index": 8,
+      "edge": [
+        0,
+        5
+      ],
+      "illegal_node": 4,
+      "illegal_coord": [
+        0,
+        10
+      ],
+      "segment_where_it_occurs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "type": "illegal_terminal_pass_through",
+      "route_index": 9,
+      "edge": [
+        1,
+        4
+      ],
+      "illegal_node": 5,
+      "illegal_coord": [
+        10,
+        10
+      ],
+      "segment_where_it_occurs": [
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "type": "illegal_terminal_pass_through",
+      "route_index": 10,
+      "edge": [
+        1,
+        3
+      ],
+      "illegal_node": 2,
+      "illegal_coord": [
+        20,
+        0
+      ],
+      "segment_where_it_occurs": [
+        [
+          10,
+          0
+        ],
+        [
+          30,
+          0
+        ]
+      ]
+    }
+  ],
+  "illegal_self_endpoint_reentry_count": 0,
+  "illegal_self_endpoint_reentry_routes": [],
+  "route_endpoint_mismatch_count": 0,
+  "route_endpoint_mismatch_routes": [],
+  "conflict_summary": {
+    "total_conflicts": 4,
+    "grid_edge_conflict_count": 3,
+    "vertex_conflict_count": 1,
+    "illegal_terminal_pass_through_count": 3,
+    "illegal_self_endpoint_reentry_count": 0,
+    "route_endpoint_mismatch_count": 0,
+    "invalid_route_count": 3,
+    "is_legal": false,
+    "atomic_grid_edge_overlap_count": 3,
+    "conflict_route_count": 5,
+    "conflict_rate": 0.36363636363636365,
+    "conflict_route_rate": 0.45454545454545453,
+    "non_conflicting_route_ratio": 0.5454545454545454,
+    "top_congested_edges": [
+      {
+        "grid_edge": [
+          [
+            0,
+            10
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "usage_count": 3,
+        "route_indices": [
+          2,
+          8,
+          9
+        ]
+      }
+    ],
+    "top_congested_vertices": [
+      {
+        "grid_vertex": [
+          10,
+          10
+        ],
+        "usage_count": 3,
+        "route_indices": [
+          2,
+          8,
+          9
+        ]
+      },
+      {
+        "grid_vertex": [
+          10,
+          0
+        ],
+        "usage_count": 3,
+        "route_indices": [
+          0,
+          9,
+          10
+        ]
+      },
+      {
+        "grid_vertex": [
+          0,
+          10
+        ],
+        "usage_count": 3,
+        "route_indices": [
+          2,
+          8,
+          9
+        ]
+      },
+      {
+        "grid_vertex": [
+          30,
+          0
+        ],
+        "usage_count": 2,
+        "route_indices": [
+          1,
+          10
+        ]
+      },
+      {
+        "grid_vertex": [
+          20,
+          0
+        ],
+        "usage_count": 2,
+        "route_indices": [
+          1,
+          10
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "edge_overlap_count": 3,
+    "grid_edge_conflict_count": 3,
+    "vertex_conflict_count": 1,
+    "illegal_terminal_pass_through_count": 3,
+    "illegal_self_endpoint_reentry_count": 0,
+    "route_endpoint_mismatch_count": 0,
+    "invalid_route_count": 3,
+    "is_legal": false,
+    "atomic_grid_edge_overlap_count": 3,
+    "conflict_route_count": 5,
+    "total_conflicts": 4,
+    "conflict_rate": 0.36363636363636365,
+    "conflict_route_rate": 0.45454545454545453,
+    "non_conflicting_route_ratio": 0.5454545454545454
+  },
+  "conflict_edges": [
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "conflicts": [
+    {
+      "type": "grid_edge_conflict",
+      "route_indices": [
+        2,
+        8
+      ],
+      "edges": [
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "shared_grid_edges": [
+        [
+          [
+            0,
+            10
+          ],
+          [
+            10,
+            10
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "grid_edge_conflict",
+      "route_indices": [
+        2,
+        9
+      ],
+      "edges": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "shared_grid_edges": [
+        [
+          [
+            0,
+            10
+          ],
+          [
+            10,
+            10
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "grid_edge_conflict",
+      "route_indices": [
+        8,
+        9
+      ],
+      "edges": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "shared_grid_edges": [
+        [
+          [
+            0,
+            10
+          ],
+          [
+            10,
+            10
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "vertex_conflict",
+      "route_indices": [
+        1,
+        10
+      ],
+      "edges": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "shared_vertices": [
+        [
+          20,
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,955 @@
+[
+  {
+    "benchmark_name": "LOCAL_30_EDGE_BENCHMARK",
+    "abstract_planarity_status": {
+      "is_planar": true,
+      "failure_type": null,
+      "node_count": 16,
+      "edge_count": 30,
+      "obstruction_edges": [],
+      "obstruction_nodes": [],
+      "possible_kuratowski_subgraph": null,
+      "reason": "Layer abstract graph is planar."
+    },
+    "zero_route_edges": [],
+    "route_option_count_min": 50,
+    "route_option_count_median": 50.0,
+    "route_option_count_max": 50,
+    "max_port_saturation_ratio": 1.0,
+    "high_degree_nodes": [
+      {
+        "node": 1,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 2,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 4,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 5,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 6,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 7,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 8,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 9,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 10,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 11,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 13,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 14,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      }
+    ],
+    "top_candidate_resource_edges": [
+      {
+        "grid_edge": [
+          [
+            28,
+            9
+          ],
+          [
+            28,
+            10
+          ]
+        ],
+        "usage_count": 75
+      },
+      {
+        "grid_edge": [
+          [
+            2,
+            9
+          ],
+          [
+            2,
+            10
+          ]
+        ],
+        "usage_count": 74
+      },
+      {
+        "grid_edge": [
+          [
+            28,
+            8
+          ],
+          [
+            28,
+            9
+          ]
+        ],
+        "usage_count": 73
+      },
+      {
+        "grid_edge": [
+          [
+            28,
+            10
+          ],
+          [
+            29,
+            10
+          ]
+        ],
+        "usage_count": 73
+      },
+      {
+        "grid_edge": [
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ]
+        ],
+        "usage_count": 72
+      },
+      {
+        "grid_edge": [
+          [
+            28,
+            20
+          ],
+          [
+            29,
+            20
+          ]
+        ],
+        "usage_count": 72
+      },
+      {
+        "grid_edge": [
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            10
+          ]
+        ],
+        "usage_count": 71
+      },
+      {
+        "grid_edge": [
+          [
+            28,
+            5
+          ],
+          [
+            28,
+            6
+          ]
+        ],
+        "usage_count": 71
+      },
+      {
+        "grid_edge": [
+          [
+            28,
+            7
+          ],
+          [
+            28,
+            8
+          ]
+        ],
+        "usage_count": 71
+      },
+      {
+        "grid_edge": [
+          [
+            28,
+            6
+          ],
+          [
+            28,
+            7
+          ]
+        ],
+        "usage_count": 71
+      }
+    ],
+    "top_candidate_resource_vertices": [
+      {
+        "grid_vertex": [
+          2,
+          2
+        ],
+        "usage_count": 114
+      },
+      {
+        "grid_vertex": [
+          2,
+          8
+        ],
+        "usage_count": 112
+      },
+      {
+        "grid_vertex": [
+          28,
+          2
+        ],
+        "usage_count": 112
+      },
+      {
+        "grid_vertex": [
+          8,
+          2
+        ],
+        "usage_count": 109
+      },
+      {
+        "grid_vertex": [
+          2,
+          28
+        ],
+        "usage_count": 109
+      },
+      {
+        "grid_vertex": [
+          28,
+          8
+        ],
+        "usage_count": 109
+      },
+      {
+        "grid_vertex": [
+          28,
+          10
+        ],
+        "usage_count": 109
+      },
+      {
+        "grid_vertex": [
+          2,
+          10
+        ],
+        "usage_count": 108
+      },
+      {
+        "grid_vertex": [
+          2,
+          20
+        ],
+        "usage_count": 106
+      },
+      {
+        "grid_vertex": [
+          28,
+          20
+        ],
+        "usage_count": 106
+      }
+    ]
+  },
+  {
+    "benchmark_name": "HIGH_DEGREE_PORT_STRESS",
+    "abstract_planarity_status": {
+      "is_planar": false,
+      "failure_type": "TYPE P: abstract_nonplanar_layer",
+      "node_count": 16,
+      "edge_count": 30,
+      "obstruction_edges": [
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "obstruction_nodes": [
+        5,
+        10,
+        11,
+        14,
+        15
+      ],
+      "possible_kuratowski_subgraph": {
+        "nodes": [
+          5,
+          10,
+          11,
+          14,
+          15
+        ],
+        "edges": [
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            14,
+            15
+          ]
+        ]
+      },
+      "reason": "Layer contains a Kuratowski subdivision, so no single-layer no-crossing routing exists."
+    },
+    "skipped_candidate_generation": true,
+    "zero_route_edges": [],
+    "route_option_count_min": 0,
+    "route_option_count_median": 0,
+    "route_option_count_max": 0,
+    "max_port_saturation_ratio": 0.0,
+    "high_degree_nodes": [],
+    "top_candidate_resource_edges": [],
+    "top_candidate_resource_vertices": []
+  },
+  {
+    "benchmark_name": "ROW_K4_STRESS",
+    "abstract_planarity_status": {
+      "is_planar": true,
+      "failure_type": null,
+      "node_count": 16,
+      "edge_count": 30,
+      "obstruction_edges": [],
+      "obstruction_nodes": [],
+      "possible_kuratowski_subgraph": null,
+      "reason": "Layer abstract graph is planar."
+    },
+    "zero_route_edges": [],
+    "route_option_count_min": 50,
+    "route_option_count_median": 50.0,
+    "route_option_count_max": 50,
+    "max_port_saturation_ratio": 1.0,
+    "high_degree_nodes": [
+      {
+        "node": 0,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 3,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 4,
+        "degree": 5,
+        "port_count": 8,
+        "port_saturation_ratio": 0.625
+      },
+      {
+        "node": 7,
+        "degree": 5,
+        "port_count": 8,
+        "port_saturation_ratio": 0.625
+      },
+      {
+        "node": 8,
+        "degree": 5,
+        "port_count": 8,
+        "port_saturation_ratio": 0.625
+      },
+      {
+        "node": 11,
+        "degree": 5,
+        "port_count": 8,
+        "port_saturation_ratio": 0.625
+      },
+      {
+        "node": 12,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      },
+      {
+        "node": 15,
+        "degree": 4,
+        "port_count": 4,
+        "port_saturation_ratio": 1.0
+      }
+    ],
+    "top_candidate_resource_edges": [
+      {
+        "grid_edge": [
+          [
+            28,
+            8
+          ],
+          [
+            28,
+            9
+          ]
+        ],
+        "usage_count": 79
+      },
+      {
+        "grid_edge": [
+          [
+            2,
+            -45
+          ],
+          [
+            3,
+            -45
+          ]
+        ],
+        "usage_count": 77
+      },
+      {
+        "grid_edge": [
+          [
+            4,
+            -45
+          ],
+          [
+            5,
+            -45
+          ]
+        ],
+        "usage_count": 77
+      },
+      {
+        "grid_edge": [
+          [
+            5,
+            -45
+          ],
+          [
+            6,
+            -45
+          ]
+        ],
+        "usage_count": 77
+      },
+      {
+        "grid_edge": [
+          [
+            6,
+            -45
+          ],
+          [
+            7,
+            -45
+          ]
+        ],
+        "usage_count": 77
+      },
+      {
+        "grid_edge": [
+          [
+            3,
+            -45
+          ],
+          [
+            4,
+            -45
+          ]
+        ],
+        "usage_count": 77
+      },
+      {
+        "grid_edge": [
+          [
+            7,
+            -45
+          ],
+          [
+            8,
+            -45
+          ]
+        ],
+        "usage_count": 77
+      },
+      {
+        "grid_edge": [
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            2
+          ]
+        ],
+        "usage_count": 77
+      },
+      {
+        "grid_edge": [
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            2
+          ]
+        ],
+        "usage_count": 77
+      },
+      {
+        "grid_edge": [
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            2
+          ]
+        ],
+        "usage_count": 77
+      }
+    ],
+    "top_candidate_resource_vertices": [
+      {
+        "grid_vertex": [
+          1,
+          19
+        ],
+        "usage_count": 131
+      },
+      {
+        "grid_vertex": [
+          29,
+          19
+        ],
+        "usage_count": 129
+      },
+      {
+        "grid_vertex": [
+          28,
+          2
+        ],
+        "usage_count": 128
+      },
+      {
+        "grid_vertex": [
+          29,
+          11
+        ],
+        "usage_count": 127
+      },
+      {
+        "grid_vertex": [
+          1,
+          9
+        ],
+        "usage_count": 121
+      },
+      {
+        "grid_vertex": [
+          28,
+          8
+        ],
+        "usage_count": 118
+      },
+      {
+        "grid_vertex": [
+          1,
+          11
+        ],
+        "usage_count": 118
+      },
+      {
+        "grid_vertex": [
+          2,
+          2
+        ],
+        "usage_count": 115
+      },
+      {
+        "grid_vertex": [
+          29,
+          9
+        ],
+        "usage_count": 115
+      },
+      {
+        "grid_vertex": [
+          29,
+          21
+        ],
+        "usage_count": 115
+      }
+    ]
+  },
+  {
+    "benchmark_name": "LONG_EDGE_CORNER_STRESS",
+    "abstract_planarity_status": {
+      "is_planar": false,
+      "failure_type": "TYPE P: abstract_nonplanar_layer",
+      "node_count": 16,
+      "edge_count": 30,
+      "obstruction_edges": [
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "obstruction_nodes": [
+        0,
+        1,
+        2,
+        3,
+        12,
+        13,
+        14,
+        15
+      ],
+      "possible_kuratowski_subgraph": {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          12,
+          13,
+          14,
+          15
+        ],
+        "edges": [
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            13,
+            14
+          ]
+        ]
+      },
+      "reason": "Layer contains a Kuratowski subdivision, so no single-layer no-crossing routing exists."
+    },
+    "skipped_candidate_generation": true,
+    "zero_route_edges": [],
+    "route_option_count_min": 0,
+    "route_option_count_median": 0,
+    "route_option_count_max": 0,
+    "max_port_saturation_ratio": 0.0,
+    "high_degree_nodes": [],
+    "top_candidate_resource_edges": [],
+    "top_candidate_resource_vertices": []
+  },
+  {
+    "benchmark_name": "DIAGONAL_MIXED_STRESS",
+    "abstract_planarity_status": {
+      "is_planar": false,
+      "failure_type": "TYPE P: abstract_nonplanar_layer",
+      "node_count": 16,
+      "edge_count": 30,
+      "obstruction_edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          12,
+          15
+        ]
+      ],
+      "obstruction_nodes": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        15
+      ],
+      "possible_kuratowski_subgraph": {
+        "nodes": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "edges": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            12,
+            15
+          ]
+        ]
+      },
+      "reason": "Layer contains a Kuratowski subdivision, so no single-layer no-crossing routing exists."
+    },
+    "skipped_candidate_generation": true,
+    "zero_route_edges": [],
+    "route_option_count_min": 0,
+    "route_option_count_median": 0,
+    "route_option_count_max": 0,
+    "max_port_saturation_ratio": 0.0,
+    "high_degree_nodes": [],
+    "top_candidate_resource_edges": [],
+    "top_candidate_resource_vertices": []
+  }
+]

@@ -1,0 +1,376 @@
+[
+  {
+    "benchmark_name": "LOCAL_30_EDGE_BENCHMARK",
+    "is_planar": true,
+    "failure_type": null,
+    "node_count": 16,
+    "edge_count": 30,
+    "obstruction_edges": [],
+    "obstruction_nodes": [],
+    "possible_kuratowski_subgraph": null,
+    "reason": "Layer abstract graph is planar."
+  },
+  {
+    "benchmark_name": "HIGH_DEGREE_PORT_STRESS",
+    "is_planar": false,
+    "failure_type": "TYPE P: abstract_nonplanar_layer",
+    "node_count": 16,
+    "edge_count": 30,
+    "obstruction_edges": [
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "obstruction_nodes": [
+      5,
+      10,
+      11,
+      14,
+      15
+    ],
+    "possible_kuratowski_subgraph": {
+      "nodes": [
+        5,
+        10,
+        11,
+        14,
+        15
+      ],
+      "edges": [
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          14,
+          15
+        ]
+      ]
+    },
+    "reason": "Layer contains a Kuratowski subdivision, so no single-layer no-crossing routing exists."
+  },
+  {
+    "benchmark_name": "ROW_K4_STRESS",
+    "is_planar": true,
+    "failure_type": null,
+    "node_count": 16,
+    "edge_count": 30,
+    "obstruction_edges": [],
+    "obstruction_nodes": [],
+    "possible_kuratowski_subgraph": null,
+    "reason": "Layer abstract graph is planar."
+  },
+  {
+    "benchmark_name": "LONG_EDGE_CORNER_STRESS",
+    "is_planar": false,
+    "failure_type": "TYPE P: abstract_nonplanar_layer",
+    "node_count": 16,
+    "edge_count": 30,
+    "obstruction_edges": [
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "obstruction_nodes": [
+      0,
+      1,
+      2,
+      3,
+      12,
+      13,
+      14,
+      15
+    ],
+    "possible_kuratowski_subgraph": {
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        12,
+        13,
+        14,
+        15
+      ],
+      "edges": [
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          13,
+          14
+        ]
+      ]
+    },
+    "reason": "Layer contains a Kuratowski subdivision, so no single-layer no-crossing routing exists."
+  },
+  {
+    "benchmark_name": "DIAGONAL_MIXED_STRESS",
+    "is_planar": false,
+    "failure_type": "TYPE P: abstract_nonplanar_layer",
+    "node_count": 16,
+    "edge_count": 30,
+    "obstruction_edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        12,
+        15
+      ]
+    ],
+    "obstruction_nodes": [
+      0,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      15
+    ],
+    "possible_kuratowski_subgraph": {
+      "nodes": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        15
+      ],
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          12,
+          15
+        ]
+      ]
+    },
+    "reason": "Layer contains a Kuratowski subdivision, so no single-layer no-crossing routing exists."
+  }
+]

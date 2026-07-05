@@ -1,0 +1,245 @@
+{
+  "mandatory_by_edge": {
+    "(0,1)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(0,2)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(0,3)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(0,4)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(1,2)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(1,3)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(2,3)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(3,7)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(4,5)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(4,6)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(4,7)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(4,8)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(5,6)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(5,7)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(6,7)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(7,11)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(8,9)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(8,10)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(8,11)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(8,12)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(9,10)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(9,11)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(10,11)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(11,15)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(12,13)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(12,14)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(12,15)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(13,14)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(13,15)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    },
+    "(14,15)": {
+      "mandatory_grid_edges": [],
+      "mandatory_body_grid_edges": [],
+      "mandatory_terminal_stub_edges": [],
+      "mandatory_terminal_adjacent_edges": [],
+      "mandatory_ports": [],
+      "mandatory_grid_vertices": []
+    }
+  },
+  "shared_mandatory_resources": []
+}

@@ -1,0 +1,3069 @@
+{
+  "route_option_counts": {
+    "(0,1)": 50,
+    "(0,4)": 50,
+    "(0,5)": 50,
+    "(1,2)": 50,
+    "(1,4)": 50,
+    "(1,5)": 50,
+    "(2,3)": 50,
+    "(2,6)": 50,
+    "(2,7)": 50,
+    "(3,6)": 50,
+    "(3,7)": 50,
+    "(4,5)": 50,
+    "(4,8)": 50,
+    "(5,6)": 50,
+    "(6,7)": 50,
+    "(7,11)": 50,
+    "(8,9)": 50,
+    "(8,12)": 50,
+    "(8,13)": 50,
+    "(9,10)": 50,
+    "(9,12)": 50,
+    "(9,13)": 50,
+    "(10,11)": 50,
+    "(10,14)": 50,
+    "(10,15)": 50,
+    "(11,14)": 50,
+    "(11,15)": 50,
+    "(12,13)": 50,
+    "(13,14)": 50,
+    "(14,15)": 50
+  },
+  "min_route_option_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      14,
+      15
+    ]
+  ],
+  "zero_route_edges": [],
+  "node_degrees": {
+    "0": 3,
+    "1": 4,
+    "2": 4,
+    "3": 3,
+    "4": 4,
+    "5": 4,
+    "6": 4,
+    "7": 4,
+    "8": 4,
+    "9": 4,
+    "10": 4,
+    "11": 4,
+    "12": 3,
+    "13": 4,
+    "14": 4,
+    "15": 3
+  },
+  "node_port_counts": {
+    "0": 4,
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "6": 4,
+    "7": 4,
+    "8": 4,
+    "9": 4,
+    "10": 4,
+    "11": 4,
+    "12": 4,
+    "13": 4,
+    "14": 4,
+    "15": 4
+  },
+  "port_saturation_ratio": {
+    "0": 0.75,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 0.75,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 0.75,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 0.75
+  },
+  "endpoint_port_coverage": {
+    "(0,1)": {
+      "edge": [
+        0,
+        1
+      ],
+      "u": {
+        "node": 0,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 1,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(0,4)": {
+      "edge": [
+        0,
+        4
+      ],
+      "u": {
+        "node": 0,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 4,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(0,5)": {
+      "edge": [
+        0,
+        5
+      ],
+      "u": {
+        "node": 0,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 5,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(1,2)": {
+      "edge": [
+        1,
+        2
+      ],
+      "u": {
+        "node": 1,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 2,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(1,4)": {
+      "edge": [
+        1,
+        4
+      ],
+      "u": {
+        "node": 1,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 4,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(1,5)": {
+      "edge": [
+        1,
+        5
+      ],
+      "u": {
+        "node": 1,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 5,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(2,3)": {
+      "edge": [
+        2,
+        3
+      ],
+      "u": {
+        "node": 2,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 3,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(2,6)": {
+      "edge": [
+        2,
+        6
+      ],
+      "u": {
+        "node": 2,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 6,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(2,7)": {
+      "edge": [
+        2,
+        7
+      ],
+      "u": {
+        "node": 2,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 7,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(3,6)": {
+      "edge": [
+        3,
+        6
+      ],
+      "u": {
+        "node": 3,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 6,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(3,7)": {
+      "edge": [
+        3,
+        7
+      ],
+      "u": {
+        "node": 3,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 7,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(4,5)": {
+      "edge": [
+        4,
+        5
+      ],
+      "u": {
+        "node": 4,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 5,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(4,8)": {
+      "edge": [
+        4,
+        8
+      ],
+      "u": {
+        "node": 4,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 8,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(5,6)": {
+      "edge": [
+        5,
+        6
+      ],
+      "u": {
+        "node": 5,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 6,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(6,7)": {
+      "edge": [
+        6,
+        7
+      ],
+      "u": {
+        "node": 6,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 7,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(7,11)": {
+      "edge": [
+        7,
+        11
+      ],
+      "u": {
+        "node": 7,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 11,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(8,9)": {
+      "edge": [
+        8,
+        9
+      ],
+      "u": {
+        "node": 8,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 9,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(8,12)": {
+      "edge": [
+        8,
+        12
+      ],
+      "u": {
+        "node": 8,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 12,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(8,13)": {
+      "edge": [
+        8,
+        13
+      ],
+      "u": {
+        "node": 8,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 13,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(9,10)": {
+      "edge": [
+        9,
+        10
+      ],
+      "u": {
+        "node": 9,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 10,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(9,12)": {
+      "edge": [
+        9,
+        12
+      ],
+      "u": {
+        "node": 9,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 12,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(9,13)": {
+      "edge": [
+        9,
+        13
+      ],
+      "u": {
+        "node": 9,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 13,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(10,11)": {
+      "edge": [
+        10,
+        11
+      ],
+      "u": {
+        "node": 10,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 11,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(10,14)": {
+      "edge": [
+        10,
+        14
+      ],
+      "u": {
+        "node": 10,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 14,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(10,15)": {
+      "edge": [
+        10,
+        15
+      ],
+      "u": {
+        "node": 10,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 15,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(11,14)": {
+      "edge": [
+        11,
+        14
+      ],
+      "u": {
+        "node": 11,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 14,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(11,15)": {
+      "edge": [
+        11,
+        15
+      ],
+      "u": {
+        "node": 11,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 15,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(12,13)": {
+      "edge": [
+        12,
+        13
+      ],
+      "u": {
+        "node": 12,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 13,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(13,14)": {
+      "edge": [
+        13,
+        14
+      ],
+      "u": {
+        "node": 13,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 14,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(14,15)": {
+      "edge": [
+        14,
+        15
+      ],
+      "u": {
+        "node": 14,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 15,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    }
+  },
+  "endpoint_port_coverage_by_edge": {
+    "(0,1)": {
+      "edge": [
+        0,
+        1
+      ],
+      "u": {
+        "node": 0,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 1,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(0,4)": {
+      "edge": [
+        0,
+        4
+      ],
+      "u": {
+        "node": 0,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 4,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(0,5)": {
+      "edge": [
+        0,
+        5
+      ],
+      "u": {
+        "node": 0,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_ports": [
+          "n0_E0",
+          "n0_N0",
+          "n0_S0",
+          "n0_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 5,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(1,2)": {
+      "edge": [
+        1,
+        2
+      ],
+      "u": {
+        "node": 1,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 2,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(1,4)": {
+      "edge": [
+        1,
+        4
+      ],
+      "u": {
+        "node": 1,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 4,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(1,5)": {
+      "edge": [
+        1,
+        5
+      ],
+      "u": {
+        "node": 1,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_ports": [
+          "n1_E0",
+          "n1_N0",
+          "n1_S0",
+          "n1_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 5,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(2,3)": {
+      "edge": [
+        2,
+        3
+      ],
+      "u": {
+        "node": 2,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 3,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(2,6)": {
+      "edge": [
+        2,
+        6
+      ],
+      "u": {
+        "node": 2,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 6,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(2,7)": {
+      "edge": [
+        2,
+        7
+      ],
+      "u": {
+        "node": 2,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_ports": [
+          "n2_E0",
+          "n2_N0",
+          "n2_S0",
+          "n2_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 7,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(3,6)": {
+      "edge": [
+        3,
+        6
+      ],
+      "u": {
+        "node": 3,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 6,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(3,7)": {
+      "edge": [
+        3,
+        7
+      ],
+      "u": {
+        "node": 3,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_ports": [
+          "n3_E0",
+          "n3_N0",
+          "n3_S0",
+          "n3_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 7,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(4,5)": {
+      "edge": [
+        4,
+        5
+      ],
+      "u": {
+        "node": 4,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 5,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(4,8)": {
+      "edge": [
+        4,
+        8
+      ],
+      "u": {
+        "node": 4,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_ports": [
+          "n4_E0",
+          "n4_N0",
+          "n4_S0",
+          "n4_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 8,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(5,6)": {
+      "edge": [
+        5,
+        6
+      ],
+      "u": {
+        "node": 5,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_ports": [
+          "n5_E0",
+          "n5_N0",
+          "n5_S0",
+          "n5_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 6,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(6,7)": {
+      "edge": [
+        6,
+        7
+      ],
+      "u": {
+        "node": 6,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_ports": [
+          "n6_E0",
+          "n6_N0",
+          "n6_S0",
+          "n6_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 7,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(7,11)": {
+      "edge": [
+        7,
+        11
+      ],
+      "u": {
+        "node": 7,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_ports": [
+          "n7_E0",
+          "n7_N0",
+          "n7_S0",
+          "n7_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 11,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(8,9)": {
+      "edge": [
+        8,
+        9
+      ],
+      "u": {
+        "node": 8,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 9,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(8,12)": {
+      "edge": [
+        8,
+        12
+      ],
+      "u": {
+        "node": 8,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 12,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(8,13)": {
+      "edge": [
+        8,
+        13
+      ],
+      "u": {
+        "node": 8,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_ports": [
+          "n8_E0",
+          "n8_N0",
+          "n8_S0",
+          "n8_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 13,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(9,10)": {
+      "edge": [
+        9,
+        10
+      ],
+      "u": {
+        "node": 9,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 10,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(9,12)": {
+      "edge": [
+        9,
+        12
+      ],
+      "u": {
+        "node": 9,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 12,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(9,13)": {
+      "edge": [
+        9,
+        13
+      ],
+      "u": {
+        "node": 9,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_ports": [
+          "n9_E0",
+          "n9_N0",
+          "n9_S0",
+          "n9_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 13,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(10,11)": {
+      "edge": [
+        10,
+        11
+      ],
+      "u": {
+        "node": 10,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 11,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(10,14)": {
+      "edge": [
+        10,
+        14
+      ],
+      "u": {
+        "node": 10,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 14,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(10,15)": {
+      "edge": [
+        10,
+        15
+      ],
+      "u": {
+        "node": 10,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_ports": [
+          "n10_E0",
+          "n10_N0",
+          "n10_S0",
+          "n10_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 15,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(11,14)": {
+      "edge": [
+        11,
+        14
+      ],
+      "u": {
+        "node": 11,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 14,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(11,15)": {
+      "edge": [
+        11,
+        15
+      ],
+      "u": {
+        "node": 11,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_ports": [
+          "n11_E0",
+          "n11_N0",
+          "n11_S0",
+          "n11_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 15,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(12,13)": {
+      "edge": [
+        12,
+        13
+      ],
+      "u": {
+        "node": 12,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_ports": [
+          "n12_E0",
+          "n12_N0",
+          "n12_S0",
+          "n12_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 13,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(13,14)": {
+      "edge": [
+        13,
+        14
+      ],
+      "u": {
+        "node": 13,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_ports": [
+          "n13_E0",
+          "n13_N0",
+          "n13_S0",
+          "n13_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 14,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    },
+    "(14,15)": {
+      "edge": [
+        14,
+        15
+      ],
+      "u": {
+        "node": 14,
+        "degree": 4,
+        "port_count": 4,
+        "available_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_ports": [
+          "n14_E0",
+          "n14_N0",
+          "n14_S0",
+          "n14_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      },
+      "v": {
+        "node": 15,
+        "degree": 3,
+        "port_count": 4,
+        "available_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_ports": [
+          "n15_E0",
+          "n15_N0",
+          "n15_S0",
+          "n15_W0"
+        ],
+        "covered_port_count": 4,
+        "coverage_ratio": 1.0
+      }
+    }
+  },
+  "top_candidate_resource_edges": [
+    {
+      "grid_edge": [
+        [
+          28,
+          9
+        ],
+        [
+          28,
+          10
+        ]
+      ],
+      "usage_count": 75
+    },
+    {
+      "grid_edge": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "usage_count": 74
+    },
+    {
+      "grid_edge": [
+        [
+          28,
+          8
+        ],
+        [
+          28,
+          9
+        ]
+      ],
+      "usage_count": 73
+    },
+    {
+      "grid_edge": [
+        [
+          28,
+          10
+        ],
+        [
+          29,
+          10
+        ]
+      ],
+      "usage_count": 73
+    },
+    {
+      "grid_edge": [
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "usage_count": 72
+    },
+    {
+      "grid_edge": [
+        [
+          28,
+          20
+        ],
+        [
+          29,
+          20
+        ]
+      ],
+      "usage_count": 72
+    },
+    {
+      "grid_edge": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "usage_count": 71
+    },
+    {
+      "grid_edge": [
+        [
+          28,
+          5
+        ],
+        [
+          28,
+          6
+        ]
+      ],
+      "usage_count": 71
+    },
+    {
+      "grid_edge": [
+        [
+          28,
+          7
+        ],
+        [
+          28,
+          8
+        ]
+      ],
+      "usage_count": 71
+    },
+    {
+      "grid_edge": [
+        [
+          28,
+          6
+        ],
+        [
+          28,
+          7
+        ]
+      ],
+      "usage_count": 71
+    }
+  ],
+  "top_candidate_resource_vertices": [
+    {
+      "grid_vertex": [
+        2,
+        2
+      ],
+      "usage_count": 114
+    },
+    {
+      "grid_vertex": [
+        2,
+        8
+      ],
+      "usage_count": 112
+    },
+    {
+      "grid_vertex": [
+        28,
+        2
+      ],
+      "usage_count": 112
+    },
+    {
+      "grid_vertex": [
+        8,
+        2
+      ],
+      "usage_count": 109
+    },
+    {
+      "grid_vertex": [
+        2,
+        28
+      ],
+      "usage_count": 109
+    },
+    {
+      "grid_vertex": [
+        28,
+        8
+      ],
+      "usage_count": 109
+    },
+    {
+      "grid_vertex": [
+        28,
+        10
+      ],
+      "usage_count": 109
+    },
+    {
+      "grid_vertex": [
+        2,
+        10
+      ],
+      "usage_count": 108
+    },
+    {
+      "grid_vertex": [
+        2,
+        20
+      ],
+      "usage_count": 106
+    },
+    {
+      "grid_vertex": [
+        28,
+        20
+      ],
+      "usage_count": 106
+    }
+  ],
+  "abstract_planarity_status": {
+    "is_planar": true,
+    "failure_type": null,
+    "node_count": 16,
+    "edge_count": 30,
+    "obstruction_edges": [],
+    "obstruction_nodes": [],
+    "possible_kuratowski_subgraph": null,
+    "reason": "Layer abstract graph is planar."
+  }
+}

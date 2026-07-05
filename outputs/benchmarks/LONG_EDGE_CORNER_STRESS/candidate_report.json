@@ -1,0 +1,134 @@
+{
+  "abstract_planarity_status": {
+    "is_planar": false,
+    "failure_type": "TYPE P: abstract_nonplanar_layer",
+    "node_count": 16,
+    "edge_count": 30,
+    "obstruction_edges": [
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "obstruction_nodes": [
+      0,
+      1,
+      2,
+      3,
+      12,
+      13,
+      14,
+      15
+    ],
+    "possible_kuratowski_subgraph": {
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        12,
+        13,
+        14,
+        15
+      ],
+      "edges": [
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          13,
+          14
+        ]
+      ]
+    },
+    "reason": "Layer contains a Kuratowski subdivision, so no single-layer no-crossing routing exists."
+  },
+  "skipped_candidate_generation": true,
+  "route_option_counts": {},
+  "min_route_option_edges": [],
+  "zero_route_edges": [],
+  "node_degrees": {},
+  "node_port_counts": {},
+  "port_saturation_ratio": {},
+  "endpoint_port_coverage": {},
+  "endpoint_port_coverage_by_edge": {},
+  "top_candidate_resource_edges": [],
+  "top_candidate_resource_vertices": []
+}

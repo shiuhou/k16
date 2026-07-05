@@ -1,0 +1,44 @@
+[
+  {
+    "attempt_index": 0,
+    "config_name": "Config A",
+    "config": {
+      "config_name": "Config A",
+      "track_step": 1,
+      "box_radius": 1,
+      "grid_margin": 15,
+      "outer_margin_levels": 3,
+      "outer_ring_levels": [],
+      "port_slack": 0,
+      "max_routes_per_edge": 100,
+      "time_limit_seconds": 5,
+      "num_workers": 8,
+      "feasibility_only": true,
+      "enforce_grid_edge_capacity": true,
+      "enforce_grid_vertex_capacity": true,
+      "enforce_port_capacity": true,
+      "run_optimization_after_feasible": false,
+      "required_endpoint_port_coverage": 6,
+      "force_port_pair_enumeration": true,
+      "enforce_terminal_stub_edge_capacity": false,
+      "enforce_terminal_adjacent_edge_capacity": false,
+      "enforce_body_grid_edge_capacity": false
+    },
+    "route_option_counts_summary": {
+      "min": 100,
+      "median": 100.0,
+      "max": 100
+    },
+    "zero_route_edges": [],
+    "port_saturation_ratio_max": 1.0,
+    "status": "OPTIMAL",
+    "solve_time": 1.6986383759940509,
+    "selected_route_count": 30,
+    "verify_report": {
+      "is_legal": true,
+      "violation_count": 0,
+      "violations": [],
+      "selected_route_count": 30
+    }
+  }
+]

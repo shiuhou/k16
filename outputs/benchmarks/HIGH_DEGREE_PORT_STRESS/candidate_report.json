@@ -1,0 +1,120 @@
+{
+  "abstract_planarity_status": {
+    "is_planar": false,
+    "failure_type": "TYPE P: abstract_nonplanar_layer",
+    "node_count": 16,
+    "edge_count": 30,
+    "obstruction_edges": [
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "obstruction_nodes": [
+      5,
+      10,
+      11,
+      14,
+      15
+    ],
+    "possible_kuratowski_subgraph": {
+      "nodes": [
+        5,
+        10,
+        11,
+        14,
+        15
+      ],
+      "edges": [
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          14,
+          15
+        ]
+      ]
+    },
+    "reason": "Layer contains a Kuratowski subdivision, so no single-layer no-crossing routing exists."
+  },
+  "skipped_candidate_generation": true,
+  "route_option_counts": {},
+  "min_route_option_edges": [],
+  "zero_route_edges": [],
+  "node_degrees": {},
+  "node_port_counts": {},
+  "port_saturation_ratio": {},
+  "endpoint_port_coverage": {},
+  "endpoint_port_coverage_by_edge": {},
+  "top_candidate_resource_edges": [],
+  "top_candidate_resource_vertices": []
+}

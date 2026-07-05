@@ -1,0 +1,214 @@
+[
+  {
+    "attempt_index": 0,
+    "config_name": "Config A",
+    "config": {
+      "config_name": "Config A",
+      "track_step": 1,
+      "box_radius": 1,
+      "grid_margin": 15,
+      "outer_margin_levels": 3,
+      "outer_ring_levels": [],
+      "port_slack": 0,
+      "max_routes_per_edge": 100,
+      "time_limit_seconds": 5,
+      "num_workers": 8,
+      "feasibility_only": true,
+      "enforce_grid_edge_capacity": true,
+      "enforce_grid_vertex_capacity": true,
+      "enforce_port_capacity": true,
+      "run_optimization_after_feasible": false,
+      "required_endpoint_port_coverage": 6,
+      "force_port_pair_enumeration": true,
+      "enforce_terminal_stub_edge_capacity": false,
+      "enforce_terminal_adjacent_edge_capacity": false,
+      "enforce_body_grid_edge_capacity": false
+    },
+    "route_option_counts_summary": {
+      "min": 100,
+      "median": 100.0,
+      "max": 100
+    },
+    "zero_route_edges": [],
+    "port_saturation_ratio_max": 1.0,
+    "status": "INFEASIBLE",
+    "solve_time": 2.786300071005826,
+    "verify_report": {
+      "is_legal": false,
+      "violations": [
+        {
+          "type": "solver_status",
+          "status": "INFEASIBLE"
+        }
+      ]
+    },
+    "failure_type": "PENDING_FINAL_DIAGNOSTICS",
+    "relaxation_status": {},
+    "port_relaxation_status": {}
+  },
+  {
+    "attempt_index": 1,
+    "config_name": "Config B",
+    "config": {
+      "config_name": "Config B",
+      "track_step": 1,
+      "box_radius": 1,
+      "grid_margin": 20,
+      "outer_margin_levels": 4,
+      "outer_ring_levels": [],
+      "port_slack": 2,
+      "max_routes_per_edge": 50,
+      "time_limit_seconds": 5,
+      "num_workers": 8,
+      "feasibility_only": true,
+      "enforce_grid_edge_capacity": true,
+      "enforce_grid_vertex_capacity": true,
+      "enforce_port_capacity": true,
+      "run_optimization_after_feasible": false,
+      "required_endpoint_port_coverage": 6,
+      "force_port_pair_enumeration": true,
+      "enforce_terminal_stub_edge_capacity": false,
+      "enforce_terminal_adjacent_edge_capacity": false,
+      "enforce_body_grid_edge_capacity": false
+    },
+    "route_option_counts_summary": {
+      "min": 50,
+      "median": 50.0,
+      "max": 50
+    },
+    "zero_route_edges": [],
+    "port_saturation_ratio_max": 0.625,
+    "status": "INFEASIBLE",
+    "solve_time": 9.201711882007658,
+    "verify_report": {
+      "is_legal": false,
+      "violations": [
+        {
+          "type": "solver_status",
+          "status": "INFEASIBLE"
+        }
+      ]
+    },
+    "failure_type": "PENDING_FINAL_DIAGNOSTICS",
+    "relaxation_status": {},
+    "port_relaxation_status": {}
+  },
+  {
+    "attempt_index": 2,
+    "config_name": "Config C",
+    "config": {
+      "config_name": "Config C",
+      "track_step": 1,
+      "box_radius": 1,
+      "grid_margin": 25,
+      "outer_margin_levels": 5,
+      "outer_ring_levels": [],
+      "port_slack": 4,
+      "max_routes_per_edge": 50,
+      "time_limit_seconds": 5,
+      "num_workers": 8,
+      "feasibility_only": true,
+      "enforce_grid_edge_capacity": true,
+      "enforce_grid_vertex_capacity": true,
+      "enforce_port_capacity": true,
+      "run_optimization_after_feasible": false,
+      "required_endpoint_port_coverage": 6,
+      "force_port_pair_enumeration": true,
+      "enforce_terminal_stub_edge_capacity": false,
+      "enforce_terminal_adjacent_edge_capacity": false,
+      "enforce_body_grid_edge_capacity": false
+    },
+    "route_option_counts_summary": {
+      "min": 50,
+      "median": 50.0,
+      "max": 50
+    },
+    "zero_route_edges": [],
+    "port_saturation_ratio_max": 0.5,
+    "status": "INFEASIBLE",
+    "solve_time": 17.039389179000864,
+    "verify_report": {
+      "is_legal": false,
+      "violations": [
+        {
+          "type": "solver_status",
+          "status": "INFEASIBLE"
+        }
+      ]
+    },
+    "failure_type": "PENDING_FINAL_DIAGNOSTICS",
+    "relaxation_status": {},
+    "port_relaxation_status": {}
+  },
+  {
+    "attempt_index": 3,
+    "config_name": "Config D",
+    "config": {
+      "config_name": "Config D",
+      "track_step": 1,
+      "box_radius": 1,
+      "grid_margin": 30,
+      "outer_margin_levels": 6,
+      "outer_ring_levels": [],
+      "port_slack": 6,
+      "max_routes_per_edge": 50,
+      "time_limit_seconds": 5,
+      "num_workers": 8,
+      "feasibility_only": true,
+      "enforce_grid_edge_capacity": true,
+      "enforce_grid_vertex_capacity": true,
+      "enforce_port_capacity": true,
+      "run_optimization_after_feasible": false,
+      "required_endpoint_port_coverage": 6,
+      "force_port_pair_enumeration": true,
+      "enforce_terminal_stub_edge_capacity": false,
+      "enforce_terminal_adjacent_edge_capacity": false,
+      "enforce_body_grid_edge_capacity": false
+    },
+    "route_option_counts_summary": {
+      "min": 50,
+      "median": 50.0,
+      "max": 50
+    },
+    "zero_route_edges": [],
+    "port_saturation_ratio_max": 0.4166666666666667,
+    "status": "INFEASIBLE",
+    "solve_time": 44.07118633699429,
+    "verify_report": {
+      "is_legal": false,
+      "violations": [
+        {
+          "type": "solver_status",
+          "status": "INFEASIBLE"
+        }
+      ]
+    },
+    "failure_type": "TYPE D: grid_vertex_bottleneck",
+    "relaxation_status": {
+      "exactly_one_only": "OPTIMAL",
+      "with_ports": "OPTIMAL",
+      "with_grid_edges": "OPTIMAL",
+      "with_grid_vertices": "INFEASIBLE"
+    },
+    "port_relaxation_status": {
+      "exactly_one_only": "OPTIMAL",
+      "ports_only": "OPTIMAL",
+      "with_ports_only": "OPTIMAL",
+      "without_ports_with_grid_edges": "OPTIMAL",
+      "without_ports_with_grid_vertices": "INFEASIBLE",
+      "full_model": "INFEASIBLE"
+    },
+    "resource_relaxation_status": {
+      "exactly_one_only": "OPTIMAL",
+      "ports_only": "OPTIMAL",
+      "terminal_stub_edges_only": "OPTIMAL",
+      "terminal_adjacent_edges_only": "OPTIMAL",
+      "body_grid_edges_only": "OPTIMAL",
+      "all_grid_edges_without_ports": "OPTIMAL",
+      "all_grid_edges_without_terminal_stub_edges": "OPTIMAL",
+      "all_grid_edges_without_terminal_adjacent_edges": "OPTIMAL",
+      "grid_vertices_only": "INFEASIBLE",
+      "full_model": "INFEASIBLE"
+    }
+  }
+]

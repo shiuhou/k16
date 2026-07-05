@@ -1,0 +1,1035 @@
+{
+  "status": "OPTIMAL",
+  "objective_value": null,
+  "selected_route_count": 30,
+  "selected_routes": [
+    {
+      "edge": [
+        0,
+        1
+      ],
+      "route_index": 44,
+      "start_port": "n0_S0",
+      "end_port": "n1_W0",
+      "polyline": [
+        [
+          0,
+          -1
+        ],
+        [
+          8,
+          -1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ],
+      "length": 10,
+      "bend_count": 2,
+      "outside_penalty": 2,
+      "score": 44
+    },
+    {
+      "edge": [
+        0,
+        4
+      ],
+      "route_index": 44,
+      "start_port": "n0_W0",
+      "end_port": "n4_S0",
+      "polyline": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "length": 10,
+      "bend_count": 2,
+      "outside_penalty": 2,
+      "score": 44
+    },
+    {
+      "edge": [
+        0,
+        5
+      ],
+      "route_index": 22,
+      "start_port": "n0_E0",
+      "end_port": "n5_W0",
+      "polyline": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "length": 18,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 42
+    },
+    {
+      "edge": [
+        1,
+        2
+      ],
+      "route_index": 10,
+      "start_port": "n1_E0",
+      "end_port": "n2_W0",
+      "polyline": [
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          -1
+        ],
+        [
+          18,
+          -1
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          19,
+          0
+        ]
+      ],
+      "length": 10,
+      "bend_count": 4,
+      "outside_penalty": 2,
+      "score": 28
+    },
+    {
+      "edge": [
+        1,
+        4
+      ],
+      "route_index": 49,
+      "start_port": "n1_S0",
+      "end_port": "n4_W0",
+      "polyline": [
+        [
+          10,
+          -1
+        ],
+        [
+          10,
+          -2
+        ],
+        [
+          -2,
+          -2
+        ],
+        [
+          -2,
+          10
+        ],
+        [
+          -1,
+          10
+        ]
+      ],
+      "length": 26,
+      "bend_count": 3,
+      "outside_penalty": 5,
+      "score": 57
+    },
+    {
+      "edge": [
+        1,
+        5
+      ],
+      "route_index": 18,
+      "start_port": "n1_N0",
+      "end_port": "n5_S0",
+      "polyline": [
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "length": 8,
+      "bend_count": 0,
+      "outside_penalty": 0,
+      "score": 28
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "route_index": 45,
+      "start_port": "n2_E0",
+      "end_port": "n3_S0",
+      "polyline": [
+        [
+          21,
+          0
+        ],
+        [
+          22,
+          0
+        ],
+        [
+          22,
+          -1
+        ],
+        [
+          30,
+          -1
+        ]
+      ],
+      "length": 10,
+      "bend_count": 2,
+      "outside_penalty": 2,
+      "score": 44
+    },
+    {
+      "edge": [
+        2,
+        6
+      ],
+      "route_index": 28,
+      "start_port": "n2_N0",
+      "end_port": "n6_W0",
+      "polyline": [
+        [
+          20,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          18,
+          10
+        ],
+        [
+          19,
+          10
+        ]
+      ],
+      "length": 12,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 36
+    },
+    {
+      "edge": [
+        2,
+        7
+      ],
+      "route_index": 49,
+      "start_port": "n2_S0",
+      "end_port": "n7_E0",
+      "polyline": [
+        [
+          20,
+          -1
+        ],
+        [
+          20,
+          -2
+        ],
+        [
+          32,
+          -2
+        ],
+        [
+          32,
+          10
+        ],
+        [
+          31,
+          10
+        ]
+      ],
+      "length": 26,
+      "bend_count": 3,
+      "outside_penalty": 5,
+      "score": 57
+    },
+    {
+      "edge": [
+        3,
+        6
+      ],
+      "route_index": 19,
+      "start_port": "n3_W0",
+      "end_port": "n6_S0",
+      "polyline": [
+        [
+          29,
+          0
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          20,
+          9
+        ]
+      ],
+      "length": 18,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 42
+    },
+    {
+      "edge": [
+        3,
+        7
+      ],
+      "route_index": 45,
+      "start_port": "n3_E0",
+      "end_port": "n7_S0",
+      "polyline": [
+        [
+          31,
+          0
+        ],
+        [
+          31,
+          8
+        ],
+        [
+          30,
+          8
+        ],
+        [
+          30,
+          9
+        ]
+      ],
+      "length": 10,
+      "bend_count": 2,
+      "outside_penalty": 2,
+      "score": 44
+    },
+    {
+      "edge": [
+        4,
+        5
+      ],
+      "route_index": 30,
+      "start_port": "n4_E0",
+      "end_port": "n5_N0",
+      "polyline": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "length": 12,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 36
+    },
+    {
+      "edge": [
+        4,
+        8
+      ],
+      "route_index": 10,
+      "start_port": "n4_N0",
+      "end_port": "n8_S0",
+      "polyline": [
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          -1,
+          12
+        ],
+        [
+          -1,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          19
+        ]
+      ],
+      "length": 10,
+      "bend_count": 4,
+      "outside_penalty": 2,
+      "score": 28
+    },
+    {
+      "edge": [
+        5,
+        6
+      ],
+      "route_index": 39,
+      "start_port": "n5_E0",
+      "end_port": "n6_N0",
+      "polyline": [
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          20,
+          11
+        ]
+      ],
+      "length": 12,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 36
+    },
+    {
+      "edge": [
+        6,
+        7
+      ],
+      "route_index": 18,
+      "start_port": "n6_E0",
+      "end_port": "n7_W0",
+      "polyline": [
+        [
+          21,
+          10
+        ],
+        [
+          29,
+          10
+        ]
+      ],
+      "length": 8,
+      "bend_count": 0,
+      "outside_penalty": 0,
+      "score": 28
+    },
+    {
+      "edge": [
+        7,
+        11
+      ],
+      "route_index": 10,
+      "start_port": "n7_N0",
+      "end_port": "n11_S0",
+      "polyline": [
+        [
+          30,
+          11
+        ],
+        [
+          30,
+          12
+        ],
+        [
+          31,
+          12
+        ],
+        [
+          31,
+          18
+        ],
+        [
+          30,
+          18
+        ],
+        [
+          30,
+          19
+        ]
+      ],
+      "length": 10,
+      "bend_count": 4,
+      "outside_penalty": 2,
+      "score": 28
+    },
+    {
+      "edge": [
+        8,
+        9
+      ],
+      "route_index": 29,
+      "start_port": "n8_E0",
+      "end_port": "n9_S0",
+      "polyline": [
+        [
+          1,
+          20
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          10,
+          19
+        ]
+      ],
+      "length": 12,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 36
+    },
+    {
+      "edge": [
+        8,
+        12
+      ],
+      "route_index": 45,
+      "start_port": "n8_N0",
+      "end_port": "n12_W0",
+      "polyline": [
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          -1,
+          22
+        ],
+        [
+          -1,
+          30
+        ]
+      ],
+      "length": 10,
+      "bend_count": 2,
+      "outside_penalty": 2,
+      "score": 44
+    },
+    {
+      "edge": [
+        8,
+        13
+      ],
+      "route_index": 49,
+      "start_port": "n8_W0",
+      "end_port": "n13_N0",
+      "polyline": [
+        [
+          -1,
+          20
+        ],
+        [
+          -2,
+          20
+        ],
+        [
+          -2,
+          32
+        ],
+        [
+          10,
+          32
+        ],
+        [
+          10,
+          31
+        ]
+      ],
+      "length": 26,
+      "bend_count": 3,
+      "outside_penalty": 5,
+      "score": 57
+    },
+    {
+      "edge": [
+        9,
+        10
+      ],
+      "route_index": 32,
+      "start_port": "n9_E0",
+      "end_port": "n10_S0",
+      "polyline": [
+        [
+          11,
+          20
+        ],
+        [
+          12,
+          20
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          20,
+          19
+        ]
+      ],
+      "length": 10,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 34
+    },
+    {
+      "edge": [
+        9,
+        12
+      ],
+      "route_index": 19,
+      "start_port": "n9_W0",
+      "end_port": "n12_S0",
+      "polyline": [
+        [
+          9,
+          20
+        ],
+        [
+          9,
+          28
+        ],
+        [
+          0,
+          28
+        ],
+        [
+          0,
+          29
+        ]
+      ],
+      "length": 18,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 42
+    },
+    {
+      "edge": [
+        9,
+        13
+      ],
+      "route_index": 18,
+      "start_port": "n9_N0",
+      "end_port": "n13_S0",
+      "polyline": [
+        [
+          10,
+          21
+        ],
+        [
+          10,
+          29
+        ]
+      ],
+      "length": 8,
+      "bend_count": 0,
+      "outside_penalty": 0,
+      "score": 28
+    },
+    {
+      "edge": [
+        10,
+        11
+      ],
+      "route_index": 18,
+      "start_port": "n10_E0",
+      "end_port": "n11_W0",
+      "polyline": [
+        [
+          21,
+          20
+        ],
+        [
+          29,
+          20
+        ]
+      ],
+      "length": 8,
+      "bend_count": 0,
+      "outside_penalty": 0,
+      "score": 28
+    },
+    {
+      "edge": [
+        10,
+        14
+      ],
+      "route_index": 27,
+      "start_port": "n10_W0",
+      "end_port": "n14_S0",
+      "polyline": [
+        [
+          19,
+          20
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          18,
+          29
+        ],
+        [
+          20,
+          29
+        ]
+      ],
+      "length": 12,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 36
+    },
+    {
+      "edge": [
+        10,
+        15
+      ],
+      "route_index": 18,
+      "start_port": "n10_N0",
+      "end_port": "n15_W0",
+      "polyline": [
+        [
+          20,
+          21
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          29,
+          22
+        ],
+        [
+          29,
+          30
+        ]
+      ],
+      "length": 18,
+      "bend_count": 2,
+      "outside_penalty": 0,
+      "score": 42
+    },
+    {
+      "edge": [
+        11,
+        14
+      ],
+      "route_index": 49,
+      "start_port": "n11_E0",
+      "end_port": "n14_N0",
+      "polyline": [
+        [
+          31,
+          20
+        ],
+        [
+          32,
+          20
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          20,
+          32
+        ],
+        [
+          20,
+          31
+        ]
+      ],
+      "length": 26,
+      "bend_count": 3,
+      "outside_penalty": 5,
+      "score": 57
+    },
+    {
+      "edge": [
+        11,
+        15
+      ],
+      "route_index": 44,
+      "start_port": "n11_N0",
+      "end_port": "n15_E0",
+      "polyline": [
+        [
+          30,
+          21
+        ],
+        [
+          30,
+          22
+        ],
+        [
+          31,
+          22
+        ],
+        [
+          31,
+          30
+        ]
+      ],
+      "length": 10,
+      "bend_count": 2,
+      "outside_penalty": 2,
+      "score": 44
+    },
+    {
+      "edge": [
+        12,
+        13
+      ],
+      "route_index": 44,
+      "start_port": "n12_N0",
+      "end_port": "n13_W0",
+      "polyline": [
+        [
+          0,
+          31
+        ],
+        [
+          8,
+          31
+        ],
+        [
+          8,
+          30
+        ],
+        [
+          9,
+          30
+        ]
+      ],
+      "length": 10,
+      "bend_count": 2,
+      "outside_penalty": 2,
+      "score": 44
+    },
+    {
+      "edge": [
+        13,
+        14
+      ],
+      "route_index": 10,
+      "start_port": "n13_E0",
+      "end_port": "n14_W0",
+      "polyline": [
+        [
+          11,
+          30
+        ],
+        [
+          12,
+          30
+        ],
+        [
+          12,
+          31
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          18,
+          30
+        ],
+        [
+          19,
+          30
+        ]
+      ],
+      "length": 10,
+      "bend_count": 4,
+      "outside_penalty": 2,
+      "score": 28
+    },
+    {
+      "edge": [
+        14,
+        15
+      ],
+      "route_index": 45,
+      "start_port": "n14_E0",
+      "end_port": "n15_N0",
+      "polyline": [
+        [
+          21,
+          30
+        ],
+        [
+          22,
+          30
+        ],
+        [
+          22,
+          31
+        ],
+        [
+          30,
+          31
+        ]
+      ],
+      "length": 10,
+      "bend_count": 2,
+      "outside_penalty": 2,
+      "score": 44
+    }
+  ],
+  "selected_route_scores": {
+    "(0,1)": 44,
+    "(0,4)": 44,
+    "(0,5)": 42,
+    "(1,2)": 28,
+    "(1,4)": 57,
+    "(1,5)": 28,
+    "(2,3)": 44,
+    "(2,6)": 36,
+    "(2,7)": 57,
+    "(3,6)": 42,
+    "(3,7)": 44,
+    "(4,5)": 36,
+    "(4,8)": 28,
+    "(5,6)": 36,
+    "(6,7)": 28,
+    "(7,11)": 28,
+    "(8,9)": 36,
+    "(8,12)": 44,
+    "(8,13)": 57,
+    "(9,10)": 34,
+    "(9,12)": 42,
+    "(9,13)": 28,
+    "(10,11)": 28,
+    "(10,14)": 36,
+    "(10,15)": 42,
+    "(11,14)": 57,
+    "(11,15)": 44,
+    "(12,13)": 44,
+    "(13,14)": 28,
+    "(14,15)": 44
+  },
+  "selected_resource_summary": {
+    "grid_edge_count": 398,
+    "grid_vertex_count": 428,
+    "port_count": 60,
+    "total_length": 398,
+    "total_bend_count": 64,
+    "total_outside_penalty": 44,
+    "total_score": 1186
+  },
+  "verify_report": {
+    "is_legal": true,
+    "violation_count": 0,
+    "violations": [],
+    "selected_route_count": 30
+  },
+  "is_legal": true,
+  "attempts": [
+    {
+      "attempt_index": 0,
+      "config": {
+        "track_step": 1,
+        "box_radius": 1,
+        "grid_margin": 15,
+        "outer_margin_levels": 3,
+        "max_routes_per_edge": 50,
+        "time_limit_seconds": 30,
+        "num_workers": 8,
+        "feasibility_only": true,
+        "enforce_grid_edge_capacity": true,
+        "enforce_grid_vertex_capacity": true,
+        "enforce_port_capacity": true
+      },
+      "route_option_counts_summary": {
+        "min": 50,
+        "median": 50.0,
+        "max": 50
+      },
+      "zero_route_edges": [],
+      "port_saturation_ratio_max": 1.0,
+      "status": "OPTIMAL",
+      "solve_time": 6.915065187000437,
+      "selected_route_count": 30,
+      "verify_report": {
+        "is_legal": true,
+        "violation_count": 0,
+        "violations": [],
+        "selected_route_count": 30
+      }
+    }
+  ]
+}

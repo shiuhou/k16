@@ -1,9 +1,12 @@
 from __future__ import annotations
 
+import builtins
 import json
 
+import pytest
+
 from experiments.run_candidate_routes_benchmarks import run_candidate_benchmarks
-from experiments.run_row_k4_diagnostics import _mode_settings, run_row_k4_diagnostics
+from experiments.run_row_k4_diagnostics import _mode_settings, _plot_candidate_routes_debug, run_row_k4_diagnostics
 from k16_router.layer_benchmarks import ROW_K4_STRESS
 from k16_router.problem import GRID_COORDS
 from k16_router.row_k4_diagnostics import (
@@ -242,3 +245,17 @@ def test_row_k4_medium_mode_settings_are_bounded_without_running_medium():
     assert settings["make_plots"] is False
     assert settings["diagnostics_filename"] == "row_k4_diagnostics_medium.json"
     assert settings["log_filename"] == "row_k4_medium.log"
+
+
+def test_row_k4_plotting_requires_matplotlib_with_clear_error(monkeypatch, tmp_path):
+    original_import = builtins.__import__
+
+    def blocked_import(name, globals=None, locals=None, fromlist=(), level=0):
+        if name == "matplotlib" or name.startswith("matplotlib."):
+            raise ModuleNotFoundError("No module named 'matplotlib'", name="matplotlib")
+        return original_import(name, globals, locals, fromlist, level)
+
+    monkeypatch.setattr(builtins, "__import__", blocked_import)
+
+    with pytest.raises(RuntimeError, match="Plotting ROW_K4 diagnostics requires matplotlib"):
+        _plot_candidate_routes_debug({}, {}, [], output_path=tmp_path / "unused.png")

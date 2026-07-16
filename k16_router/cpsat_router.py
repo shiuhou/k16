@@ -1178,6 +1178,10 @@ def _selected_route_to_json(selected: Dict[str, Any]) -> Dict[str, Any]:
         "bend_count": option.bend_count,
         "outside_penalty": option.outside_penalty,
         "score": option.score,
+        "joint_option_id": option.joint_option_id,
+        "skeleton_id": option.body_skeleton_id,
+        "connector_option_id": option.connector_option_id,
+        "follows_joint_assignment": option.follows_joint_assignment,
     }
 
 

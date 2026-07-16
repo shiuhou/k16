@@ -7,10 +7,6 @@ import time
 from pathlib import Path
 from typing import Mapping
 
-import matplotlib
-
-matplotlib.use("Agg")
-
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
@@ -22,7 +18,8 @@ from k16_router.problem import GRID_COORDS  # noqa: E402
 from k16_router.route_generation import CandidateRouteConfig, generate_route_options_for_layer  # noqa: E402
 from k16_router.row_k4_diagnostics import build_row_k4_diagnostics, generate_hotspot_avoiding_candidates  # noqa: E402
 from k16_router.terminal import build_terminal_boxes  # noqa: E402
-from k16_router.visualize import plot_candidate_routes_debug  # noqa: E402
+
+_PLOT_IMPORT_ERROR = "Plotting ROW_K4 diagnostics requires matplotlib. Install matplotlib or run without --make-plots."
 
 
 def run_row_k4_diagnostics(
@@ -84,12 +81,13 @@ def run_row_k4_diagnostics(
     )
 
     if make_plots:
-        plot_candidate_routes_debug(route_options, terminal_boxes, GRID_COORDS, output_path=benchmark_dir / "row_k4_candidate_routes_debug.png")
+        _plot_candidate_routes_debug(route_options, terminal_boxes, GRID_COORDS, output_path=benchmark_dir / "row_k4_candidate_routes_debug.png")
         if include_hotspot_candidates:
             hotspot_options = generate_hotspot_avoiding_candidates(layer_edges, GRID_COORDS, terminal_boxes, cfg, route_options)
-            plot_candidate_routes_debug(hotspot_options, terminal_boxes, GRID_COORDS, output_path=benchmark_dir / "row_k4_hotspot_candidates_debug.png")
+            _plot_candidate_routes_debug(hotspot_options, terminal_boxes, GRID_COORDS, output_path=benchmark_dir / "row_k4_hotspot_candidates_debug.png")
             hotspot_result = solve_route_options(layer_edges, hotspot_options, cfg, terminal_boxes=terminal_boxes, coords=GRID_COORDS, include_failure_diagnostics=False)
             if hotspot_result["status"] in {"OPTIMAL", "FEASIBLE"} and hotspot_result.get("verify_report", {}).get("is_legal"):
+                _require_matplotlib_for_plots()
                 from experiments.run_cpsat_benchmarks import _json_safe_solution, _plot_selected_solution
 
                 (benchmark_dir / "solution.json").write_text(json.dumps(_json_safe_solution(hotspot_result), indent=2), encoding="utf-8")
@@ -125,7 +123,12 @@ def main() -> None:
         max_conflict_pair_checks=args.max_conflict_pair_checks,
         max_subset_time_limit_seconds=args.max_subset_time_limit_seconds,
     )
-    report = run_row_k4_diagnostics(**settings)
+    try:
+        report = run_row_k4_diagnostics(**settings)
+    except RuntimeError as error:
+        if str(error) == _PLOT_IMPORT_ERROR:
+            raise SystemExit(str(error)) from error
+        raise
     print(json.dumps(_summary(report), indent=2))
 
 
@@ -224,6 +227,25 @@ def _read_existing_strict_violation_count(path: Path) -> int | None:
         return None
     value = data.get("strict_shared_vertex_count")
     return int(value) if value is not None else None
+
+
+def _require_matplotlib_for_plots() -> None:
+    try:
+        import matplotlib
+    except ImportError as error:
+        raise RuntimeError(_PLOT_IMPORT_ERROR) from error
+
+    matplotlib.use("Agg")
+
+
+def _plot_candidate_routes_debug(*args: object, **kwargs: object) -> object:
+    _require_matplotlib_for_plots()
+    try:
+        from k16_router.visualize import plot_candidate_routes_debug
+
+        return plot_candidate_routes_debug(*args, **kwargs)
+    except ImportError as error:
+        raise RuntimeError(_PLOT_IMPORT_ERROR) from error
 
 
 def _write_mode_log(

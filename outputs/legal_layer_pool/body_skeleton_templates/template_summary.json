@@ -1,0 +1,17 @@
+{
+  "actual_skeletons_file": "outputs/legal_layer_pool/body_skeleton_calibration/actual_skeletons.jsonl",
+  "template_file": "/home/shiuhou/k16/outputs/legal_layer_pool/body_skeleton_templates/actual_derived_templates_v3.jsonl",
+  "raw_actual_skeleton_count": 540,
+  "canonical_template_count": 130,
+  "template_count_by_demand_class": {
+    "length_10_same_col": 72,
+    "length_20_diagonal_like": 52,
+    "length_20_same_col": 6
+  },
+  "template_count_by_shape_type": {
+    "horizontal_channel": 2,
+    "mixed_dogleg": 126,
+    "vertical_channel": 2
+  },
+  "duplicate_template_count": 410
+}

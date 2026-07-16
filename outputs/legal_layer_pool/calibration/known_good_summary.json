@@ -1,0 +1,87 @@
+{
+  "output_dir": "/home/shiuhou/k16/outputs/legal_layer_pool/calibration",
+  "generated_trials_file": "/home/shiuhou/k16/outputs/legal_layer_pool/layer_pool_trials.jsonl",
+  "candidate_count": 8,
+  "legal_layer_count": 8,
+  "legal_layer_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "all_mapping_valid": true,
+  "all_transforms_strict_legal": true,
+  "config": {
+    "config_name": "Stage 6C.1 known-good calibration",
+    "max_routes_per_edge": 200,
+    "grid_margin": 30,
+    "outer_margin_levels": 3,
+    "time_limit_seconds": 90
+  },
+  "cpsat_status_counts": {
+    "OPTIMAL": 8
+  },
+  "failure_type_counts": {},
+  "transform_status": {
+    "LOCAL_30_EDGE_BENCHMARK": {
+      "edge_count": 30,
+      "cpsat_status": "OPTIMAL",
+      "verify_is_legal": true,
+      "transform_mapping_valid": true,
+      "transform_failure_reason": null
+    },
+    "rotate_90": {
+      "edge_count": 30,
+      "cpsat_status": "OPTIMAL",
+      "verify_is_legal": true,
+      "transform_mapping_valid": true,
+      "transform_failure_reason": null
+    },
+    "rotate_180": {
+      "edge_count": 30,
+      "cpsat_status": "OPTIMAL",
+      "verify_is_legal": true,
+      "transform_mapping_valid": true,
+      "transform_failure_reason": null
+    },
+    "rotate_270": {
+      "edge_count": 30,
+      "cpsat_status": "OPTIMAL",
+      "verify_is_legal": true,
+      "transform_mapping_valid": true,
+      "transform_failure_reason": null
+    },
+    "reflect_x": {
+      "edge_count": 30,
+      "cpsat_status": "OPTIMAL",
+      "verify_is_legal": true,
+      "transform_mapping_valid": true,
+      "transform_failure_reason": null
+    },
+    "reflect_y": {
+      "edge_count": 30,
+      "cpsat_status": "OPTIMAL",
+      "verify_is_legal": true,
+      "transform_mapping_valid": true,
+      "transform_failure_reason": null
+    },
+    "reflect_diag": {
+      "edge_count": 30,
+      "cpsat_status": "OPTIMAL",
+      "verify_is_legal": true,
+      "transform_mapping_valid": true,
+      "transform_failure_reason": null
+    },
+    "reflect_anti_diag": {
+      "edge_count": 30,
+      "cpsat_status": "OPTIMAL",
+      "verify_is_legal": true,
+      "transform_mapping_valid": true,
+      "transform_failure_reason": null
+    }
+  }
+}

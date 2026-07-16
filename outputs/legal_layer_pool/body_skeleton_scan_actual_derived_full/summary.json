@@ -1,0 +1,521 @@
+{
+  "input_candidate_count": 562,
+  "used_actual_derived_palette": true,
+  "scanned_candidate_count": 562,
+  "macro_feasible_count": 188,
+  "macro_near_feasible_count": 0,
+  "macro_infeasible_count": 374,
+  "macro_unknown_count": 0,
+  "macro_max_assignable_histogram": {
+    "4": 21,
+    "5": 89,
+    "6": 152,
+    "7": 51,
+    "8": 10,
+    "9": 3,
+    "10": 9,
+    "11": 10,
+    "12": 11,
+    "13": 2,
+    "14": 6,
+    "15": 4,
+    "19": 1,
+    "20": 5,
+    "30": 188
+  },
+  "average_macro_max_assignable_edge_count": 14.530249110320284,
+  "best_macro_max_assignable_edge_count": 30,
+  "candidates_with_macro_max_assignable_30": 188,
+  "candidates_with_macro_max_assignable_28_plus": 188,
+  "candidates_with_macro_max_assignable_25_plus": 188,
+  "macro_feasible_edge_coverage_count": 60,
+  "macro_near_feasible_edge_coverage_count": 60,
+  "current_legal_edge_count": 40,
+  "potential_new_edges_from_macro_feasible": 20,
+  "potential_new_edges_from_macro_near_feasible": 20,
+  "top_blocking_edges": [
+    {
+      "edge": "(9,12)",
+      "count": 374
+    },
+    {
+      "edge": "(9,13)",
+      "count": 374
+    },
+    {
+      "edge": "(10,11)",
+      "count": 374
+    },
+    {
+      "edge": "(10,14)",
+      "count": 374
+    },
+    {
+      "edge": "(10,15)",
+      "count": 374
+    },
+    {
+      "edge": "(11,14)",
+      "count": 374
+    },
+    {
+      "edge": "(11,15)",
+      "count": 374
+    },
+    {
+      "edge": "(12,13)",
+      "count": 374
+    },
+    {
+      "edge": "(14,15)",
+      "count": 374
+    },
+    {
+      "edge": "(8,13)",
+      "count": 369
+    },
+    {
+      "edge": "(6,7)",
+      "count": 368
+    },
+    {
+      "edge": "(8,9)",
+      "count": 368
+    },
+    {
+      "edge": "(8,12)",
+      "count": 368
+    },
+    {
+      "edge": "(4,5)",
+      "count": 357
+    },
+    {
+      "edge": "(3,7)",
+      "count": 356
+    },
+    {
+      "edge": "(3,6)",
+      "count": 339
+    },
+    {
+      "edge": "(2,6)",
+      "count": 323
+    },
+    {
+      "edge": "(2,7)",
+      "count": 323
+    },
+    {
+      "edge": "(2,3)",
+      "count": 311
+    },
+    {
+      "edge": "(1,5)",
+      "count": 305
+    }
+  ],
+  "top_blocking_body_vertices": [
+    {
+      "body_vertex": "(2, 20)",
+      "count": 26077
+    },
+    {
+      "body_vertex": "(22, 0)",
+      "count": 25956
+    },
+    {
+      "body_vertex": "(22, 30)",
+      "count": 25516
+    },
+    {
+      "body_vertex": "(2, 10)",
+      "count": 24852
+    },
+    {
+      "body_vertex": "(20, 28)",
+      "count": 24407
+    },
+    {
+      "body_vertex": "(22, 20)",
+      "count": 24285
+    },
+    {
+      "body_vertex": "(10, 28)",
+      "count": 24016
+    },
+    {
+      "body_vertex": "(10, 22)",
+      "count": 23888
+    },
+    {
+      "body_vertex": "(10, 2)",
+      "count": 23698
+    },
+    {
+      "body_vertex": "(28, 10)",
+      "count": 22942
+    },
+    {
+      "body_vertex": "(22, 10)",
+      "count": 22663
+    },
+    {
+      "body_vertex": "(20, 2)",
+      "count": 21453
+    },
+    {
+      "body_vertex": "(28, 20)",
+      "count": 20245
+    },
+    {
+      "body_vertex": "(20, 22)",
+      "count": 18308
+    },
+    {
+      "body_vertex": "(0, 22)",
+      "count": 17664
+    },
+    {
+      "body_vertex": "(20, 8)",
+      "count": 17061
+    },
+    {
+      "body_vertex": "(2, 0)",
+      "count": 16757
+    },
+    {
+      "body_vertex": "(10, 8)",
+      "count": 15401
+    },
+    {
+      "body_vertex": "(0, 8)",
+      "count": 14321
+    },
+    {
+      "body_vertex": "(8, 10)",
+      "count": 14305
+    }
+  ],
+  "top_edges_with_low_skeleton_diversity": [],
+  "top_candidates_by_macro_score": [
+    {
+      "candidate_id": 0,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 566,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 1,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 566,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 6,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(12,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 579,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 8,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,15)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 580,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 7,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,15)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 583,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 5,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,12)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 584,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 13,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,12)|(5,9)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 584,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 16,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,10)|(7,15)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 584,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 17,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,3)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 586,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 14,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(12,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 587,
+      "estimated_body_pressure": 110
+    }
+  ],
+  "top_candidates_by_new_edge_coverage": [
+    {
+      "candidate_id": 643,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,12)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 644,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,12)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(5,6)|(6,7)|(7,11)|(8,9)|(8,10)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 371,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,12)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(5,8)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 431,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,12)|(1,4)|(1,5)|(2,3)|(2,5)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 483,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,8)|(1,4)|(1,5)|(2,3)|(2,5)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 668,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(3,15)|(4,5)|(4,8)|(5,6)|(6,7)|(8,9)|(8,12)|(8,13)|(9,11)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 669,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(3,15)|(4,5)|(4,8)|(5,7)|(6,7)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 392,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(3,15)|(4,5)|(4,8)|(5,9)|(6,7)|(6,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 831,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,6)|(5,13)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(12,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 782,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,13)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(12,15)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    }
+  ],
+  "best_candidates_by_macro_score": [
+    {
+      "candidate_id": 0,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 566,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 1,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 566,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 6,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(12,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 579,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 8,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,15)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 580,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 7,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,15)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 583,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 5,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,12)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 584,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 13,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,12)|(5,9)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 584,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 16,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,10)|(7,15)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 584,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 17,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,3)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 586,
+      "estimated_body_pressure": 110
+    },
+    {
+      "candidate_id": 14,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(12,14)|(14,15)",
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30,
+      "macro_objective_score": 587,
+      "estimated_body_pressure": 110
+    }
+  ],
+  "best_candidates_by_new_edge_coverage": [
+    {
+      "candidate_id": 643,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,12)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 644,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,12)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(5,6)|(6,7)|(7,11)|(8,9)|(8,10)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 371,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,12)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(5,8)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 431,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,12)|(1,4)|(1,5)|(2,3)|(2,5)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 483,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,8)|(1,4)|(1,5)|(2,3)|(2,5)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 668,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(3,15)|(4,5)|(4,8)|(5,6)|(6,7)|(8,9)|(8,12)|(8,13)|(9,11)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 669,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(3,15)|(4,5)|(4,8)|(5,7)|(6,7)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 392,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(3,15)|(4,5)|(4,8)|(5,9)|(6,7)|(6,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 831,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,6)|(5,13)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(12,14)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    },
+    {
+      "candidate_id": 782,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,13)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(12,15)|(14,15)",
+      "new_edge_coverage_count": 2,
+      "macro_status": "OPTIMAL",
+      "macro_max_assignable_edge_count": 30
+    }
+  ],
+  "best_quotient_profiles_by_macro_feasibility": [
+    {
+      "quotient_profile": "UNKNOWN",
+      "candidate_count": 562,
+      "macro_feasible_count": 188,
+      "best_macro_max_assignable_edge_count": 30,
+      "average_macro_max_assignable_edge_count": 14.530249110320284
+    }
+  ],
+  "relaxation_diagnosis_histogram": {},
+  "recommended_next_action": "Route macro-feasible and near-feasible candidates only.",
+  "recommendation": "Route macro-feasible and near-feasible candidates only."
+}

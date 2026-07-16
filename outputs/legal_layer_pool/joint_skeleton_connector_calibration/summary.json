@@ -1,0 +1,18 @@
+{
+  "known_good_input_count": 8,
+  "tested_known_good_layer_count": 8,
+  "layers_with_joint_options_count": 8,
+  "joint_feasible_count": 8,
+  "full_detailed_optimal_count": 8,
+  "strict_legal_count": 8,
+  "joint_status_histogram": {
+    "OPTIMAL": 8
+  },
+  "template_file": "outputs/legal_layer_pool/body_skeleton_templates/actual_derived_templates_v3.jsonl",
+  "template_file_exists": true,
+  "template_record_count": 130,
+  "actual_skeleton_loaded_count": 540,
+  "selected_skeleton_count": 240,
+  "selected_skeleton_mapping_mode": "known_good_saved_route_actual_direct",
+  "calibration_passed": true
+}

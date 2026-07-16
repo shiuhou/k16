@@ -1,0 +1,242 @@
+{
+  "output_dir": "/home/shiuhou/k16/outputs/legal_layer_pool/structural_routing",
+  "input_planar_candidate_count": 562,
+  "selected_candidate_count": 50,
+  "tested_layer_count": 50,
+  "legal_layer_count": 0,
+  "mutated_legal_count": 0,
+  "new_legal_layer_count": 0,
+  "unique_legal_edge_count_before": 40,
+  "unique_legal_edge_count_after": 40,
+  "newly_covered_edge_count_total": 0,
+  "legal_edge_coverage_ratio_before": 0.3333333333333333,
+  "legal_edge_coverage_ratio_after": 0.3333333333333333,
+  "uncovered_edges_after": [
+    "(0,10)",
+    "(0,11)",
+    "(0,12)",
+    "(0,13)",
+    "(0,14)",
+    "(0,15)",
+    "(0,3)",
+    "(0,6)",
+    "(0,7)",
+    "(0,9)",
+    "(1,10)",
+    "(1,11)",
+    "(1,12)",
+    "(1,13)",
+    "(1,14)",
+    "(1,15)",
+    "(1,6)",
+    "(1,7)",
+    "(1,8)",
+    "(1,9)",
+    "(10,12)",
+    "(10,13)",
+    "(11,12)",
+    "(11,13)",
+    "(12,15)",
+    "(2,10)",
+    "(2,11)",
+    "(2,12)",
+    "(2,13)",
+    "(2,14)",
+    "(2,15)",
+    "(2,4)",
+    "(2,5)",
+    "(2,8)",
+    "(2,9)",
+    "(3,10)",
+    "(3,12)",
+    "(3,13)",
+    "(3,14)",
+    "(3,15)",
+    "(3,4)",
+    "(3,5)",
+    "(3,8)",
+    "(3,9)",
+    "(4,10)",
+    "(4,11)",
+    "(4,13)",
+    "(4,14)",
+    "(4,15)",
+    "(4,6)",
+    "(4,7)",
+    "(4,9)",
+    "(5,10)",
+    "(5,11)",
+    "(5,12)",
+    "(5,13)",
+    "(5,14)",
+    "(5,15)",
+    "(5,7)",
+    "(5,8)",
+    "(6,11)",
+    "(6,12)",
+    "(6,13)",
+    "(6,14)",
+    "(6,15)",
+    "(6,8)",
+    "(6,9)",
+    "(7,10)",
+    "(7,12)",
+    "(7,13)",
+    "(7,14)",
+    "(7,8)",
+    "(7,9)",
+    "(8,10)",
+    "(8,11)",
+    "(8,14)",
+    "(8,15)",
+    "(9,11)",
+    "(9,14)",
+    "(9,15)"
+  ],
+  "failure_type_histogram": {
+    "TYPE D: grid_vertex_bottleneck": 50
+  },
+  "best_legal_candidates_by_new_coverage": [],
+  "best_failed_candidates_by_priority": [
+    {
+      "candidate_id": 176,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,9)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(5,8)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    },
+    {
+      "candidate_id": 177,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(3,10)|(4,5)|(4,8)|(5,9)|(6,7)|(6,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    },
+    {
+      "candidate_id": 178,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,15)|(7,10)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    },
+    {
+      "candidate_id": 179,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,9)|(5,12)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    },
+    {
+      "candidate_id": 180,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,6)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(5,8)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    },
+    {
+      "candidate_id": 181,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(0,6)|(1,4)|(1,5)|(2,3)|(2,5)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    },
+    {
+      "candidate_id": 182,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,5)|(3,6)|(3,7)|(4,5)|(4,8)|(6,7)|(6,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    },
+    {
+      "candidate_id": 183,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,10)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(9,15)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    },
+    {
+      "candidate_id": 184,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(9,14)|(10,11)|(10,12)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    },
+    {
+      "candidate_id": 185,
+      "edge_set_hash": "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(9,15)|(10,11)|(10,13)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(14,15)",
+      "newly_covered_edge_count": 2,
+      "uncovered_edges_hit_count": 2,
+      "selection_buckets": [
+        "top_coverage",
+        "low_pressure",
+        "mixed_diversity"
+      ],
+      "cpsat_status": "INFEASIBLE",
+      "failure_type": "TYPE D: grid_vertex_bottleneck"
+    }
+  ],
+  "coverage_stalled": true,
+  "exact_cover_possible_by_coverage": false,
+  "exact_cover_attempt_count": 0,
+  "found_full_solution": false,
+  "config": {
+    "config_name": "Stage 6C.8 structural routing quick",
+    "max_routes_per_edge": 50,
+    "grid_margin": 30,
+    "time_limit_seconds": 15.0
+  }
+}

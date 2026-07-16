@@ -1,0 +1,126 @@
+{
+  "diagnosed_candidate_count": 2,
+  "joint_option_candidate_count": 4800,
+  "candidates_with_zero_joint_option_edges": 0,
+  "joint_feasible_count": 0,
+  "joint_infeasible_count": 2,
+  "joint_unknown_count": 0,
+  "joint_timeout_count": 0,
+  "average_joint_max_assignable_edge_count": 26,
+  "best_joint_max_assignable_edge_count": 26,
+  "full_detailed_tested_count": 0,
+  "full_detailed_feasible_count": 0,
+  "full_detailed_optimal_count": 0,
+  "strict_verifier_invoked_count": 0,
+  "strict_legal_count": 0,
+  "failure_type_histogram": {
+    "JSC3: connector_core_cross_zone_conflict": 2
+  },
+  "top_blocking_zone_pairs": [
+    {
+      "zone_pair": "SKELETON_CORE x TERMINAL_STUB",
+      "count": 392709
+    },
+    {
+      "zone_pair": "SKELETON_CORE x TERMINAL_ADJACENT",
+      "count": 346640
+    },
+    {
+      "zone_pair": "TERMINAL_STUB x TERMINAL_STUB",
+      "count": 303898
+    },
+    {
+      "zone_pair": "FUNNEL x SKELETON_CORE",
+      "count": 227834
+    },
+    {
+      "zone_pair": "SKELETON_CORE x SKELETON_CORE",
+      "count": 224666
+    },
+    {
+      "zone_pair": "TERMINAL_ADJACENT x TERMINAL_ADJACENT",
+      "count": 210582
+    },
+    {
+      "zone_pair": "FUNNEL x TERMINAL_ADJACENT",
+      "count": 182455
+    },
+    {
+      "zone_pair": "TERMINAL_ADJACENT x TERMINAL_STUB",
+      "count": 154378
+    },
+    {
+      "zone_pair": "FUNNEL x TERMINAL_STUB",
+      "count": 132049
+    },
+    {
+      "zone_pair": "FUNNEL x FUNNEL",
+      "count": 43360
+    },
+    {
+      "zone_pair": "ENTRY_CONNECTOR x SKELETON_CORE",
+      "count": 26468
+    },
+    {
+      "zone_pair": "EXIT_CONNECTOR x SKELETON_CORE",
+      "count": 15694
+    },
+    {
+      "zone_pair": "ENTRY_CONNECTOR x FUNNEL",
+      "count": 8656
+    },
+    {
+      "zone_pair": "EXIT_CONNECTOR x FUNNEL",
+      "count": 3834
+    },
+    {
+      "zone_pair": "ENTRY_CONNECTOR x EXIT_CONNECTOR",
+      "count": 1726
+    },
+    {
+      "zone_pair": "EXIT_CONNECTOR x EXIT_CONNECTOR",
+      "count": 932
+    },
+    {
+      "zone_pair": "ENTRY_CONNECTOR x ENTRY_CONNECTOR",
+      "count": 644
+    }
+  ],
+  "main_bottleneck_conclusion": "JSC2: STRUCTURAL_CANDIDATE_JOINT_INFEASIBLE",
+  "recommended_next_action": "Use max-assignable zone diagnostics to improve connector-aware palettes.",
+  "calibration_gate_passed": true,
+  "requested_candidate_limit": 2,
+  "effective_candidate_limit": 2,
+  "selected_candidate_ids": [
+    0,
+    1
+  ],
+  "selected_candidate_hashes": [
+    "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,6)|(6,7)|(7,11)|(8,9)|(8,12)|(8,13)|(9,10)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)",
+    "(0,1)|(0,4)|(0,5)|(1,2)|(1,4)|(1,5)|(2,3)|(2,6)|(2,7)|(3,6)|(3,7)|(4,5)|(4,8)|(5,9)|(6,7)|(6,10)|(7,11)|(8,9)|(8,12)|(8,13)|(9,12)|(9,13)|(10,11)|(10,14)|(10,15)|(11,14)|(11,15)|(12,13)|(13,14)|(14,15)"
+  ],
+  "selection_complete": true,
+  "run_id": "20260716T165606813069Z-144bc38d",
+  "run_started_at": "2026-07-16T16:56:06.813069+00:00",
+  "git_commit_hash": "8643bf26cf484fbda1907c709f08bd817a93a50b",
+  "git_worktree_dirty": true,
+  "template_file": "outputs/legal_layer_pool/body_skeleton_templates/actual_derived_templates_v3.jsonl",
+  "calibration_layer_ids": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "clean_output": true,
+  "code_path_version": "stage6d7-joint-structural-bounded-v2",
+  "run_complete": true,
+  "calibration_summary_file": "outputs/legal_layer_pool/joint_calibration_v2/summary.json",
+  "macro_feasible_file": "outputs/legal_layer_pool/body_skeleton_scan_actual_derived_full/macro_feasible_candidates.jsonl",
+  "time_limit_per_layer": 30.0,
+  "max_routes_per_edge": 200,
+  "run_completed_at": "2026-07-16T16:58:50.290479+00:00"
+}

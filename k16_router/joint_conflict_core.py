@@ -19,6 +19,7 @@ from .joint_skeleton_connector_assignment import (
     JointAssignmentConfig,
     JointRouteMacroOption,
     _joint_cost,
+    joint_option_resource_keys,
 )
 
 
@@ -29,6 +30,7 @@ class ConflictCoreConfig:
     max_witnesses: int = 10
     max_core_options_per_edge: int = 40
     max_hall_checks: int = 64
+    random_seed: int = 0
 
 
 def enumerate_max_assignable_witnesses(
@@ -47,8 +49,12 @@ def enumerate_max_assignable_witnesses(
         return {
             "status": status,
             "initial_max_status": status,
+            "objective_value": 0.0,
+            "best_objective_bound": 0.0,
             "maximum_assignable_edge_count": 0,
             "maximum_proven": False,
+            "solve_timed_out": status == "UNKNOWN",
+            "solve_infeasible": status == "INFEASIBLE",
             "witness_enumeration_status": "NOT_STARTED",
             "witness_enumeration_timed_out": status == "UNKNOWN",
             "witnesses": [],
@@ -57,6 +63,13 @@ def enumerate_max_assignable_witnesses(
 
     first_selection = _selected_map(solver, variables, options_by_edge)
     maximum = len(first_selection)
+    objective_value = float(solver.ObjectiveValue())
+    best_objective_bound = float(solver.BestObjectiveBound())
+    maximum_proven = bool(
+        status == "OPTIMAL"
+        or maximum >= len(edges)
+        or best_objective_bound <= objective_value
+    )
     selections = [first_selection]
     enumeration_status = (
         "EXHAUSTED_ALL_EDGE_SETS"
@@ -98,8 +111,12 @@ def enumerate_max_assignable_witnesses(
     return {
         "status": status,
         "initial_max_status": status,
+        "objective_value": objective_value,
+        "best_objective_bound": best_objective_bound,
         "maximum_assignable_edge_count": maximum,
-        "maximum_proven": status == "OPTIMAL",
+        "maximum_proven": maximum_proven,
+        "solve_timed_out": status == "FEASIBLE" and not maximum_proven,
+        "solve_infeasible": False,
         "witness_enumeration_status": enumeration_status,
         "witness_enumeration_timed_out": enumeration_status == "TIMEOUT",
         "witnesses": witnesses,
@@ -329,12 +346,8 @@ def _add_resource_capacities(
     usage: dict[tuple[str, Any], list[Any]] = defaultdict(list)
     for (edge, index), variable in variables.items():
         option = options_by_edge[edge][index]
-        for vertex in option.full_macro_vertices:
-            usage[("VERTEX", vertex)].append(variable)
-        for grid_edge in option.full_macro_edges:
-            usage[("GRID_EDGE", grid_edge)].append(variable)
-        for port in set(option.used_ports):
-            usage[("PORT", port)].append(variable)
+        for resource in joint_option_resource_keys(option):
+            usage[resource].append(variable)
     for resource_vars in usage.values():
         if len(resource_vars) > 1:
             model.Add(sum(resource_vars) <= 1)
@@ -347,6 +360,7 @@ def _solve(
     solver = cp_model.CpSolver()
     solver.parameters.max_time_in_seconds = float(config.time_limit_seconds)
     solver.parameters.num_search_workers = int(config.num_workers)
+    solver.parameters.random_seed = int(config.random_seed)
     status_code = solver.Solve(model)
     return solver.StatusName(status_code), solver
 
@@ -552,9 +566,12 @@ def joint_option_conflict_details(
     left: JointRouteMacroOption,
     right: JointRouteMacroOption,
 ) -> dict[str, Any]:
-    shared_vertices = set(left.full_macro_vertices & right.full_macro_vertices)
-    shared_grid_edges = set(left.full_macro_edges & right.full_macro_edges)
-    shared_ports = set(left.used_ports) & set(right.used_ports)
+    shared_resources = joint_option_resource_keys(left) & joint_option_resource_keys(right)
+    shared_vertices = {resource for kind, resource in shared_resources if kind == "VERTEX"}
+    shared_grid_edges = {
+        resource for kind, resource in shared_resources if kind == "GRID_EDGE"
+    }
+    shared_ports = {resource for kind, resource in shared_resources if kind == "PORT"}
     conflict_types: set[str] = set()
     zone_pairs: set[tuple[str, str]] = set()
     left_zones, right_zones = option_zones(left), option_zones(right)
@@ -568,6 +585,7 @@ def joint_option_conflict_details(
         conflict_types.add("BODY_GRID_EDGE_CONFLICT")
     if shared_ports:
         conflict_types.add("TERMINAL_STUB_CONFLICT")
+        zone_pairs.add(("TERMINAL_STUB", "TERMINAL_STUB"))
     if "TERMINAL_STUB" in shared_zone_names:
         conflict_types.add("TERMINAL_STUB_CONFLICT")
     if "TERMINAL_ADJACENT" in shared_zone_names:
@@ -1076,6 +1094,7 @@ def _coerce_config(
     return ConflictCoreConfig(
         time_limit_seconds=float(config.time_limit_seconds),
         num_workers=int(config.num_workers),
+        random_seed=int(getattr(config, "random_seed", 0)),
     )
 
 

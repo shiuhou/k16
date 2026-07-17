@@ -35,6 +35,7 @@ class JointAssignmentConfig:
     max_joint_options_per_edge: int = 80
     envelope_policy: str = "RADIUS_1_ENVELOPE"
     envelope_radius: int = 1
+    random_seed: int = 0
 
 
 @dataclass(frozen=True)
@@ -453,11 +454,28 @@ def diagnose_joint_max_assignable(
     status = solver.StatusName(status_code)
     selected = _selected_options(solver, variables, joint_options_by_edge) if status_code in (cp_model.OPTIMAL, cp_model.FEASIBLE) else []
     selected_edges = {item.edge for item in selected}
+    objective_value = float(solver.ObjectiveValue()) if selected else 0.0
+    best_objective_bound = (
+        float(solver.BestObjectiveBound())
+        if status_code in (cp_model.OPTIMAL, cp_model.FEASIBLE, cp_model.UNKNOWN)
+        else 0.0
+    )
+    maximum_proven = bool(
+        status_code == cp_model.OPTIMAL
+        or len(selected_edges) >= len(edges)
+        or (selected and best_objective_bound <= objective_value)
+    )
     conflict = _conflict_diagnostics(edges, joint_options_by_edge)
     return {
         "joint_max_assignable_status": status,
         "joint_max_assignable_solve_time": solve_time,
-        "max_assignable_timeout_status": status == "UNKNOWN",
+        "joint_max_assignable_objective_value": objective_value,
+        "joint_max_assignable_best_objective_bound": best_objective_bound,
+        "joint_maximum_proven": maximum_proven,
+        "max_assignable_timeout_status": status == "UNKNOWN" or (
+            status == "FEASIBLE" and not maximum_proven
+        ),
+        "max_assignable_infeasible": status == "INFEASIBLE",
         "joint_max_assignable_edge_count": len(selected_edges),
         "unassigned_edges": [list(edge) for edge in edges if edge not in selected_edges],
         "edges_with_zero_joint_options": [list(edge) for edge in edges if not joint_options_by_edge.get(edge)],
@@ -524,16 +542,17 @@ def run_joint_then_detailed(
     detailed = dict(detailed_solver(detailed_route_options_from_joint_assignment(selected)))
     detailed_status = str(detailed.get("status", "UNKNOWN"))
     verify_report = detailed.get("verify_report")
+    detailed_feasible = detailed_status in {"OPTIMAL", "FEASIBLE"}
+    strict_verifier_invoked = bool(detailed_feasible and isinstance(verify_report, Mapping))
     strict_legal = bool(
-        detailed_status in {"OPTIMAL", "FEASIBLE"}
-        and isinstance(verify_report, Mapping)
+        strict_verifier_invoked
         and verify_report.get("is_legal") is True
     )
     return {
         **_public_result(joint),
         "full_detailed_tested": True,
         "full_detailed_status": detailed_status,
-        "strict_verifier_invoked": isinstance(verify_report, Mapping),
+        "strict_verifier_invoked": strict_verifier_invoked,
         "strict_verify_is_legal": strict_legal,
         "detailed_result": detailed,
     }
@@ -579,9 +598,13 @@ def _build_joint_model(
             edge_vars.append(variable)
         if edge_vars:
             model.Add(sum(edge_vars) == 1 if exactly_one else sum(edge_vars) <= 1)
-    _add_capacity(model, variables, options_by_edge, lambda item: item.full_macro_vertices)
-    _add_capacity(model, variables, options_by_edge, lambda item: item.full_macro_edges)
-    _add_capacity(model, variables, options_by_edge, lambda item: item.used_ports)
+    usage: dict[tuple[str, Any], list[Any]] = defaultdict(list)
+    for (edge, index), variable in variables.items():
+        for resource in joint_option_resource_keys(options_by_edge[edge][index]):
+            usage[resource].append(variable)
+    for resource_vars in usage.values():
+        if len(resource_vars) > 1:
+            model.Add(sum(resource_vars) <= 1)
     if maximize_count:
         model.Maximize(sum(variables.values()))
     else:
@@ -611,6 +634,7 @@ def _conflict_diagnostics(
     options_by_edge: Mapping[Edge, Sequence[JointRouteMacroOption]],
 ) -> dict[str, Any]:
     vertex_counts: Counter[Coordinate] = Counter()
+    port_counts: Counter[str] = Counter()
     zone_counts: Counter[tuple[str, str]] = Counter()
     edge_pair_rows: list[dict[str, Any]] = []
     for left_edge, right_edge in combinations(edges, 2):
@@ -622,11 +646,22 @@ def _conflict_diagnostics(
         conflicts = 0
         for left in left_options:
             for right in right_options:
-                shared_vertices = left.full_macro_vertices & right.full_macro_vertices
-                shared_edges = left.full_macro_edges & right.full_macro_edges
-                if shared_vertices or shared_edges:
+                shared_resources = joint_option_resource_keys(left) & joint_option_resource_keys(right)
+                shared_vertices = {
+                    resource for kind, resource in shared_resources if kind == "VERTEX"
+                }
+                shared_edges = {
+                    resource for kind, resource in shared_resources if kind == "GRID_EDGE"
+                }
+                shared_ports = {
+                    resource for kind, resource in shared_resources if kind == "PORT"
+                }
+                if shared_resources:
                     conflicts += 1
                     vertex_counts.update(shared_vertices)
+                    port_counts.update(shared_ports)
+                    if shared_ports:
+                        zone_counts[("TERMINAL_STUB", "TERMINAL_STUB")] += 1
                     for left_name, left_vertices in _zones(left).items():
                         for right_name, right_vertices in _zones(right).items():
                             if left_vertices & right_vertices:
@@ -646,6 +681,9 @@ def _conflict_diagnostics(
         ],
         "top_blocking_zone_pairs": [
             {"zone_pair": list(pair), "count": count} for pair, count in zone_counts.most_common(20)
+        ],
+        "top_blocking_ports": [
+            {"port_id": port, "count": count} for port, count in port_counts.most_common(20)
         ],
         "top_edge_pairs_by_joint_conflict_ratio": sorted(
             edge_pair_rows, key=lambda row: (-row["conflict_ratio"], -row["conflicting_joint_option_pairs"])
@@ -673,6 +711,7 @@ def _solver(config: JointAssignmentConfig) -> cp_model.CpSolver:
     solver = cp_model.CpSolver()
     solver.parameters.max_time_in_seconds = float(config.time_limit_seconds)
     solver.parameters.num_search_workers = int(config.num_workers)
+    solver.parameters.random_seed = int(config.random_seed)
     return solver
 
 
@@ -684,6 +723,20 @@ def _coerce_config(config: JointAssignmentConfig | Any | None) -> JointAssignmen
     return JointAssignmentConfig(
         time_limit_seconds=float(getattr(config, "time_limit_seconds", 10.0)),
         num_workers=int(getattr(config, "num_workers", 8)),
+        random_seed=int(getattr(config, "random_seed", 0)),
+    )
+
+
+def joint_option_resource_keys(
+    option: JointRouteMacroOption,
+) -> frozenset[tuple[str, Any]]:
+    """Return the exact capacity resources used by every joint CP-SAT path."""
+    return frozenset(
+        {
+            *(("VERTEX", point) for point in option.full_macro_vertices),
+            *(("GRID_EDGE", edge) for edge in option.full_macro_edges),
+            *(("PORT", port) for port in set(option.used_ports)),
+        }
     )
 
 
